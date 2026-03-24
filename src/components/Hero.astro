@@ -1,0 +1,129 @@
+---
+---
+
+<section id="hero">
+  <div class="dot-grid" aria-hidden="true"></div>
+  <div class="container hero-inner" data-animate>
+    <div class="accent-line"></div>
+    <h1>We build technology<br />that lasts.</h1>
+    <p class="subline">
+      Norwegian tech consultancy specializing in robust web applications,
+      AI&nbsp;workflows, and thoughtful digital products.
+    </p>
+    <div class="hero-cta">
+      <a href="#portfolio" class="btn-primary">View our work</a>
+      <a href="#contact" class="btn-ghost">Get in touch</a>
+    </div>
+  </div>
+
+  <!-- Scroll hint -->
+  <div class="scroll-hint" aria-hidden="true">
+    <svg width="16" height="24" viewBox="0 0 16 24" fill="none">
+      <rect x="1" y="1" width="14" height="22" rx="7" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+      <circle cx="8" cy="7" r="2" fill="currentColor" opacity="0.6" class="scroll-dot"/>
+    </svg>
+  </div>
+</section>
+
+<style>
+  #hero {
+    position: relative;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .hero-inner {
+    position: relative;
+    z-index: 1;
+    padding-top: 80px;
+  }
+
+  h1 {
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    font-weight: 700;
+    color: var(--color-heading);
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    margin-bottom: 1.5rem;
+    max-width: 14ch;
+  }
+
+  .subline {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    color: var(--color-muted);
+    max-width: 50ch;
+    margin-bottom: 2.5rem;
+    line-height: 1.7;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background: var(--color-accent);
+    color: #0a0a0b;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: var(--radius);
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+  }
+
+  .btn-primary:hover {
+    background: #00e8bb;
+    transform: translateY(-1px);
+    box-shadow: 0 0 20px var(--color-accent-dim);
+  }
+
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background: transparent;
+    color: var(--color-body);
+    font-weight: 500;
+    font-size: 0.9rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--color-border);
+    transition: border-color 0.2s, color 0.2s;
+  }
+
+  .btn-ghost:hover {
+    border-color: var(--color-muted);
+    color: var(--color-heading);
+  }
+
+  .scroll-hint {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--color-muted);
+  }
+
+  .scroll-dot {
+    animation: scrollBounce 1.8s ease-in-out infinite;
+  }
+
+  @keyframes scrollBounce {
+    0%, 100% { cy: 7; opacity: 0.6; }
+    50% { cy: 14px; opacity: 0.3; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .scroll-dot { animation: none; }
+  }
+
+  @media (max-width: 768px) {
+    .hero-inner { padding-top: 100px; }
+  }
+</style>

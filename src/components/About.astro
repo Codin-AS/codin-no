@@ -1,0 +1,147 @@
+---
+---
+
+<section id="about" class="section">
+  <div class="container">
+    <div data-animate>
+      <div class="accent-line"></div>
+      <h2 class="section-title">Who we are</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text" data-animate>
+        <p>
+          Codin AS is a Norwegian tech consultancy founded in 2025. We build digital
+          products that are robust, thoughtful, and built to last — not just for today.
+        </p>
+        <p>
+          We care about quality over speed, clean architecture over quick hacks, and
+          solutions that still work well in two years. Every line of code is written
+          with the next person who'll read it in mind.
+        </p>
+        <p>
+          Owned and operated by <strong>Andreas Ekeland</strong>, developer with 6 years
+          of experience across the full stack — databases, CI/CD, backend, frontend,
+          system and cloud architecture. Based in Bergen, Norway.
+        </p>
+        <p class="location">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+          </svg>
+          Based in Bergen, Norway
+        </p>
+      </div>
+
+      <div class="about-values" data-animate>
+        <h3>What we stand for</h3>
+        <ul>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            Quality over speed
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            Long-term thinking
+          </li>
+          <li>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            Antifragile solutions
+          </li>
+        </ul>
+
+        <h3>Stack</h3>
+        <div class="stack-tags">
+          <span class="tag">TypeScript</span>
+          <span class="tag">Astro</span>
+          <span class="tag">Next.js</span>
+          <span class="tag">Fastify</span>
+          <span class="tag">PostgreSQL</span>
+          <span class="tag">n8n</span>
+          <span class="tag">AWS</span>
+          <span class="tag">AI/LLM</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .about-text p {
+    font-size: 1rem;
+    color: var(--color-body);
+    line-height: 1.8;
+    margin-bottom: 1.25rem;
+  }
+
+  .about-text strong {
+    color: var(--color-heading);
+    font-weight: 600;
+  }
+
+  .location {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--color-muted);
+    font-size: 0.875rem;
+    margin-bottom: 0 !important;
+    margin-top: 0.5rem;
+  }
+
+  .about-values h3 {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--color-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+  }
+
+  .about-values h3:first-child { margin-top: 0; }
+
+  .about-values ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .about-values li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.95rem;
+    color: var(--color-body);
+  }
+
+  .about-values li svg {
+    color: var(--color-accent);
+    flex-shrink: 0;
+  }
+
+  .stack-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  @media (max-width: 768px) {
+    .about-grid {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+  }
+</style>

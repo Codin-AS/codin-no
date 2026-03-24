@@ -1,0 +1,86 @@
+---
+const services = [
+  {
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>`,
+    title: 'Web Applications',
+    desc: 'Custom web apps built to last. Thoughtful architecture, clean code, seamless UX — from first line to production.',
+  },
+  {
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="9" cy="9" r="1" fill="currentColor"/><circle cx="15" cy="9" r="1" fill="currentColor"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/></svg>`,
+    title: 'AI & Automation',
+    desc: 'Workflows that work for you. From simple automations to full AI integration — we build systems that reduce noise and create value.',
+  },
+  {
+    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>`,
+    title: 'Technical Consulting',
+    desc: 'Expert guidance on architecture, stack decisions, and technical strategy. Short engagements, direct value.',
+  },
+];
+---
+
+<section id="services" class="section">
+  <div class="container">
+    <div data-animate>
+      <div class="accent-line"></div>
+      <h2 class="section-title">What we do</h2>
+    </div>
+
+    <div class="services-grid">
+      {services.map((s) => (
+        <div class="service-card" data-animate>
+          <div class="service-icon" set:html={s.icon} />
+          <h3>{s.title}</h3>
+          <p>{s.desc}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .service-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 2rem;
+    transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+  }
+
+  .service-card:hover {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 24px var(--color-accent-dim);
+    transform: translateY(-2px);
+  }
+
+  .service-icon {
+    color: var(--color-accent);
+    margin-bottom: 1.25rem;
+  }
+
+  .service-card h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--color-heading);
+    margin-bottom: 0.75rem;
+  }
+
+  .service-card p {
+    font-size: 0.9rem;
+    color: var(--color-muted);
+    line-height: 1.7;
+  }
+
+  @media (max-width: 900px) {
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 600px) {
+    .services-grid { grid-template-columns: 1fr; }
+  }
+</style>

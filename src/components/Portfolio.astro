@@ -1,0 +1,142 @@
+---
+const projects = [
+  {
+    title: 'Lecturo',
+    desc: 'Formative feedback platform for iEarth/UiB. Full-stack edtech with AI-powered insights, real-time collaboration, and seamless LMS integration.',
+    tags: ['Astro', 'TypeScript', 'Fastify', 'PostgreSQL', 'AI'],
+    href: 'https://dev.lecturo.no',
+    linkLabel: 'dev.lecturo.no',
+  },
+  {
+    title: 'Akos AS',
+    desc: 'AI workflow automation for enterprise. n8n-based system handling document processing, approvals, and internal tooling.',
+    tags: ['n8n', 'TypeScript', 'PostgreSQL', 'AI'],
+    href: null,
+    linkLabel: null,
+  },
+  {
+    title: 'Odin Ops Center',
+    desc: 'Internal mission-control portal for Codin AS. Next.js + Fastify, full observability stack, automated task management.',
+    tags: ['Next.js', 'Fastify', 'TypeScript', 'PostgreSQL'],
+    href: 'https://odin.codin.no',
+    linkLabel: 'odin.codin.no',
+  },
+];
+---
+
+<section id="portfolio" class="section">
+  <div class="container">
+    <div data-animate>
+      <div class="accent-line"></div>
+      <h2 class="section-title">Recent work</h2>
+    </div>
+
+    <div class="portfolio-grid">
+      {projects.map((p) => (
+        <article class="portfolio-card" data-animate>
+          {p.href && (
+            <a href={p.href} target="_blank" rel="noopener noreferrer" class="card-link-overlay" aria-label={`View ${p.title}`}></a>
+          )}
+          <div class="card-top">
+            <h3>{p.title}</h3>
+            {p.href && (
+              <span class="card-ext">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                </svg>
+                {p.linkLabel}
+              </span>
+            )}
+          </div>
+          <p class="card-desc">{p.desc}</p>
+          <div class="card-tags">
+            {p.tags.map((t) => <span class="tag">{t}</span>)}
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .portfolio-card {
+    position: relative;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  }
+
+  .portfolio-card:hover {
+    border-color: var(--color-accent);
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px var(--color-accent-dim);
+  }
+
+  .card-link-overlay {
+    position: absolute;
+    inset: 0;
+    border-radius: var(--radius);
+  }
+
+  .card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .card-top h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--color-heading);
+  }
+
+  .card-ext {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.72rem;
+    color: var(--color-muted);
+    white-space: nowrap;
+    position: relative;
+    z-index: 1;
+    transition: color 0.2s;
+  }
+
+  .portfolio-card:hover .card-ext {
+    color: var(--color-accent);
+  }
+
+  .card-desc {
+    font-size: 0.875rem;
+    color: var(--color-muted);
+    line-height: 1.65;
+    flex: 1;
+  }
+
+  .card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.25rem;
+  }
+
+  @media (max-width: 900px) {
+    .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 600px) {
+    .portfolio-grid { grid-template-columns: 1fr; }
+  }
+</style>
