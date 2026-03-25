@@ -1,6 +1,6 @@
 /* ============================================
    CODIN.NO — Global Styles
-   Nordic minimal — dark theme
+   Nordic minimal — light theme
    ============================================ */
 
 /* --- Google Fonts --- */
@@ -8,14 +8,14 @@
 
 /* --- Design Tokens --- */
 :root {
-  --color-bg:         #0a0a0b;
-  --color-surface:    #111113;
-  --color-border:     #1e1e21;
-  --color-muted:      #6b6b70;
-  --color-body:       #a8a8ad;
-  --color-heading:    #f0f0f2;
-  --color-accent:     #00d4aa;
-  --color-accent-dim: #00d4aa22;
+  --color-bg:         #ffffff;
+  --color-surface:    #f5f6f8;
+  --color-border:     #e2e4ea;
+  --color-muted:      #7a7d86;
+  --color-body:       #4a4d55;
+  --color-heading:    #0f1114;
+  --color-accent:     #4f8edf;
+  --color-accent-dim: #4f8edf22;
 
   --font-sans:  'Inter', system-ui, sans-serif;
   --font-mono:  'JetBrains Mono', monospace;
